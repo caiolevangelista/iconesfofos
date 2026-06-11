@@ -1,0 +1,112 @@
+[
+  {
+    "source": "Camera.png",
+    "drawable": "camera",
+    "components": [
+      "com.sec.android.app.camera/com.sec.android.app.camera.Camera"
+    ]
+  },
+  {
+    "source": "Chat.png",
+    "drawable": "chat",
+    "components": [
+      "com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity",
+      "com.samsung.android.messaging/com.samsung.android.messaging.ui.view.main.WithActivity"
+    ]
+  },
+  {
+    "source": "Clock.png",
+    "drawable": "clock",
+    "components": [
+      "com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage"
+    ]
+  },
+  {
+    "source": "Discord.png",
+    "drawable": "discord",
+    "components": [
+      "com.discord/com.discord.main.MainActivity"
+    ]
+  },
+  {
+    "source": "Gallery.png",
+    "drawable": "gallery",
+    "components": [
+      "com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryActivity"
+    ]
+  },
+  {
+    "source": "Letter.png",
+    "drawable": "letter",
+    "components": [
+      "com.google.android.gm/com.google.android.gm.ConversationListActivityGmail",
+      "com.samsung.android.email.provider/com.samsung.android.email.ui.launcher.LauncherActivity"
+    ]
+  },
+  {
+    "source": "Mini Totoro.png",
+    "drawable": "mini_totoro",
+    "components": [
+      "com.whatsapp/com.whatsapp.HomeActivity"
+    ]
+  },
+  {
+    "source": "Moon.png",
+    "drawable": "moon",
+    "components": [
+      "com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity"
+    ]
+  },
+  {
+    "source": "Music.png",
+    "drawable": "music",
+    "components": [
+      "com.spotify.music/com.spotify.music.MainActivity",
+      "com.sec.android.app.music/com.sec.android.app.music.MainActivity"
+    ]
+  },
+  {
+    "source": "Shop.png",
+    "drawable": "shop",
+    "components": [
+      "com.android.vending/com.google.android.finsky.activities.MainActivity",
+      "com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.MainForChina"
+    ]
+  },
+  {
+    "source": "Susuwatari.png",
+    "drawable": "susuwatari",
+    "components": [
+      "org.telegram.messenger/org.telegram.ui.LaunchActivity"
+    ]
+  },
+  {
+    "source": "Tiny Plant.png",
+    "drawable": "tiny_plant",
+    "components": [
+      "com.android.chrome/com.google.android.apps.chrome.Main",
+      "com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity"
+    ]
+  },
+  {
+    "source": "Tulip.png",
+    "drawable": "tulip",
+    "components": [
+      "com.instagram.android/com.instagram.mainactivity.MainActivity"
+    ]
+  },
+  {
+    "source": "Twitch.png",
+    "drawable": "twitch",
+    "components": [
+      "tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity"
+    ]
+  },
+  {
+    "source": "Youtube.png",
+    "drawable": "youtube",
+    "components": [
+      "com.google.android.youtube/com.google.android.apps.youtube.app.WatchWhileActivity"
+    ]
+  }
+]
